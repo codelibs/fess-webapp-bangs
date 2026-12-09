@@ -112,7 +112,7 @@ class TestSearchRequestParams extends SearchRequestParams {
     }
 
     @Override
-    public String getSimilarDocHash() {
+    public String getCollapseGroup() {
         return null;
     }
 }

@@ -22,7 +22,7 @@ sends a search to another site instead of searching Fess:
 - Triggers are case-insensitive.
 
 The search page and `/api/v2/search` follow the redirect: the API returns `redirect_url`, and the
-`bootstrap` theme bundled with Fess navigates to it. Other themes need the same handling.
+`standard` theme bundled with Fess navigates to it. Other themes need the same handling.
 
 Other callers cannot redirect: chat, MCP, the v1 and classic JSON APIs, and admin search. For them,
 the bang is dropped and the rest of the query is searched.
